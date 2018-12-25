@@ -1,5 +1,3 @@
 ## 参考リンク
 
-* [IntelliJ IDEA 入門](https://qiita.com/opengl-8080/items/108102d692b49f804dbd)
-* [https://qiita.com/opengl-8080/items/108102d692b49f804dbd](IntelliJ IDEA 入門)
 * (https://qiita.com/opengl-8080/items/108102d692b49f804dbd)[IntelliJ IDEA 入門]
