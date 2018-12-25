@@ -1,4 +1,0 @@
-## 参考リンク
-
-(https://qiita.com/opengl-8080/items/108102d692b49f804dbd)[IntelliJ IDEA 入門]
-(https://qiita.com/kobake@github/items/71e3a57f971ba6771356)[pom.xml のある Maven プロジェクトのディレクトリを IntelliJ IDEA でインポートする]
