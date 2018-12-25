@@ -1,5 +1,3 @@
-## 行番号を表示させる
+## 参考リンク
 
-* [File] -> [Settings]
-* [Editor] -> [General] -> [Appearance]
-* [Show line numbers] のチェックをオンにする。
+* [IntelliJ IDEA 入門](https://qiita.com/opengl-8080/items/108102d692b49f804dbd)
